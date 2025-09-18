@@ -1,0 +1,26 @@
+.imageStyle {
+    max-height: 150px;
+    margin-top: 10px;
+    display: block;
+    
+}
+
+
+.singleCountry{
+    text-align: center;
+    background-color: #f1f1f11a;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.singleCountry p, .singleCountry h4{
+    color: #fff;
+    text-align: left;
+}
+.singleCountry button{
+    margin-top: 10px;
+}
+
+.visited{
+    background-color: #3cb32cb7;
+}
